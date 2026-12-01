@@ -30,6 +30,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
@@ -37,6 +39,12 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 
 - [Disclaimer](#disclaimer)
+
+
+
+## Sector Overview & Market Dynamics
+
+The global team and workplace collaboration software market is estimated at **$31B–$45B in 2026** (or **$69B–$74B+** across broader enterprise collaboration and digital workplace suites), growing at roughly **10%–12% CAGR**. Structurally, the market is **concentrated at the top yet moderately-to-highly fragmented across the broader ecosystem**: hyperscale suites (Microsoft Teams, Google Workspace, Slack, Zoom) dominate core enterprise messaging and video, while specialized point solutions and plugin ecosystems compete intensely across project tracking, wikis, whiteboards, and HR/IT workflow automation.
 
 
 
