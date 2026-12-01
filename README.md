@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Slack](https://slack.com/)**  
-
-  Channel-based team messaging platform with extensive app directory, workflow builder, and huddles; the benchmark for workplace chat, with Deel offering an app access request plugin that lets workers request tools like Google Workspace or Slack directly from Slack .
-
-
-
-- **[Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/)**  
-
-  Microsoft 365-integrated collaboration hub combining chat, video meetings, file storage, and app integration; widely deployed in enterprises, though its feature depth makes open-source replacement a multi-tool undertaking .
-
-
-
-- **[Google Workspace](https://workspace.google.com/)**  
-
-  Productivity suite (Docs, Sheets, Slides, Meet, Drive) with real-time collaboration and a marketplace of third-party add-ons; Deel supports Google Workspace as a requestable app via its Access Management integration .
-
-
-
-- **[Zoom](https://zoom.us/)**  
-
-  Video conferencing platform with webinars, rooms, and phone; dominant in enterprise meetings, with extensive marketplace integrations for scheduling and collaboration tools.
-
-
-
-- **[Notion](https://www.notion.so/)**  
-
-  All-in-one workspace combining documents, databases, wikis, and project boards; popular for its flexibility, though self-hosted alternatives are maturing rapidly .
-
-
-
-- **[Asana](https://asana.com/)**  
-
-  Project and task management platform with timeline views, portfolios, and automation; Deel integrates with Asana via Zapier to auto-create onboarding tasks when contracts are signed .
-
-
-
-- **[Jira](https://www.atlassian.com/software/jira)**  
-
-  Issue and project tracking for software teams, with agile boards, backlog management, and extensive marketplace plugins; the enterprise standard for engineering workflows.
-
-
-
-- **[Linear](https://linear.app/)**  
-
-  Streamlined issue tracking and project planning for software teams, known for speed and keyboard-first design; a modern alternative to Jira with a focused feature set.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  Unified HR, IT, and finance platform managing employee lifecycle, device provisioning, and app access; Deel's Access Management feature (powered by JumpCloud) competes in the same app-access governance space .
-
-
-
-- **[Deel](https://www.deel.com/)**  
-
-  Global HR and payroll platform with Slack and Google Workspace plugins for app access requests and workflow automation; its Slack integration allows workers to request access to tools directly from Slack, with approvals routed via Deel's hierarchy .
+| Product | Description & Workplace Plugin Ecosystem | Starting Paid Tier Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Slack](https://slack.com/)** | Channel-based team messaging platform with an extensive app directory, workflow builder, and huddles; Deel offers an app access request plugin for Slack. | **Pro:** $7.25/user/mo (annual) or $8.75/user/mo (monthly) | **Free forever:** 90-day message/file history, max 10 third-party app integrations, 1-to-1 huddles and Slack Connect only, no Workflow Builder |
+| **[Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/)** | Microsoft 365-integrated collaboration hub combining chat, video meetings, file storage, and enterprise app integrations. | **Teams Essentials:** $4.00/user/mo (annual); **M365 Business Basic:** $7.00/user/mo (annual) | **Free forever (Teams Free):** Group meetings capped at 60 minutes and 100 participants, 5 GB cloud storage/user, no meeting recording or live captions |
+| **[Google Workspace](https://workspace.google.com/)** | Cloud productivity suite (Docs, Sheets, Slides, Meet, Drive) with real-time collaboration and a third-party add-on marketplace. | **Business Starter:** $7.00/user/mo (annual) or $8.40/user/mo (monthly) | **14-day free trial:** Up to 10 users (payment method required); full features of selected edition (Starter caps at 30 GB storage/user and 100-participant Meet) |
+| **[Zoom](https://zoom.us/)** | Enterprise video conferencing, webinars, rooms, and phone with a large marketplace of scheduling and collaboration plugins. | **Pro:** $14.16/host/mo (annual) or $16.99/host/mo (monthly) | **Free forever (Basic):** 40-minute cap on group meetings (3+ participants), up to 100 participants, local recording only (no cloud recording) |
+| **[Notion](https://www.notion.so/)** | All-in-one connected workspace combining docs, databases, wikis, and project boards with API and integration ecosystem. | **Plus:** $10.00/member/mo (annual) or $12.00/member/mo (monthly) | **Free forever:** Unlimited blocks for 1 user; workspaces with 2+ members capped at 1,000 blocks, 5 MB max file upload, 7-day page history, and 10 guests |
+| **[Asana](https://asana.com/)** | Project and task management platform with timelines, portfolios, and workflow automation; integrates with Deel via Zapier. | **Starter:** $10.99/user/mo (annual) or $13.49/user/mo (monthly) | **Free forever (Personal):** Capped at 2 users, 100 MB max file size, unlimited tasks/projects (no Timeline/Gantt, custom fields, or automations; 7-day paid trials) |
+| **[Jira](https://www.atlassian.com/software/jira)** | Issue and project tracking for software teams with agile boards, backlogs, and an extensive Atlassian Marketplace plugin ecosystem. | **Standard:** $7.91/user/mo (monthly, ~$6.52/user/mo annual equivalent for small teams) | **Free forever:** Up to 10 users, 2 GB storage, 150 automation runs/month, basic roadmaps (no advanced permissions/audit logs; 7-day Standard trial on adding 11th user) |
+| **[Linear](https://linear.app/)** | High-speed, keyboard-first issue tracking and product planning platform with Slack, GitHub, and workflow integrations. | **Basic:** $10.00/user/mo (annual) or $12.00/user/mo (monthly) | **Free forever:** Unlimited members, capped at 2 teams, 250 non-archived issues, and 10 MB file uploads |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and finance platform managing employee lifecycle, device provisioning, and SaaS app access governance. | **Core Platform:** Starts at $8.00/employee/mo base (+ modular per-employee add-ons) | **14-day free trial (Rippling IT module only):** Covers device/app management; eligible VC-backed startups get up to 6 months free via Startup Stack (core HR/Payroll via live demo) |
+| **[Deel](https://www.deel.com/)** | Global HR, payroll, and access management platform with Slack and Google Workspace plugins for automated app provisioning. | **Deel HR Core:** $5.00/employee/mo (Contractors from $49/mo; EOR from $599/mo) | **Live demo evaluation only:** No free-forever plan or self-serve free trial on current public pricing (legacy 200-seat free HRIS tier discontinued) |
 
 
 
