@@ -10,6 +10,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Workplace-Collaboration-Plugins/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Workplace-Collaboration-Plugins?style=flat-square" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workplace-Collaboration-Plugins/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Workplace-Collaboration-Plugins?style=flat-square" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workplace-Collaboration-Plugins/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 > 🚀 **A curated directory of top SaaS workplace collaboration platforms, pricing & free-tier benchmarks, and self-hosted open-source alternatives for team chat, video conferencing, project management, document collaboration, and workflow plugins.**
