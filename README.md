@@ -37,6 +37,7 @@ This repository catalogs the leading **workplace collaboration tools**, **integr
 - [❓ Frequently Asked Questions](#frequently-asked-questions)
 - [🤝 How to Contribute](#how-to-contribute)
 - [⭐ Star History](#star-history)
+- [☕ Support](#support)
 - [⚠️ Disclaimer](#disclaimer)
 
 <a name="sector-overview--market-dynamics"></a>
@@ -227,6 +228,23 @@ If you want to replace commercial per-seat SaaS subscriptions with a sovereign, 
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workplace-Collaboration-Plugins&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workplace-Collaboration-Plugins&type=date&legend=top-left)
+
+<a name="support"></a>
+
+## ☕ Support
+
+Thank you for exploring **Awesome Workplace Collaboration Plugins**! 🙏
+
+If this curated directory helped you compare SaaS tools or build your self-hosted collaboration stack, please consider supporting the project:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools and benchmarks
+- 📣 **Share** it with your engineering team, IT community, or on social media
+- ☕ **Buy me a coffee / Sponsor** via the **[GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)**
+
+<a href="https://github.com/sponsors/ishandutta2007">
+  <img src="https://img.shields.io/badge/Sponsor%20%E2%98%95%20Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" />
+</a>
 
 <a name="disclaimer"></a>
 
