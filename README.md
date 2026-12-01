@@ -67,93 +67,124 @@ The global team and workplace collaboration software market is estimated at **$3
 
 ## Open-Source GitHub Projects
 
+All open-source repositories below are sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Fair-code workflow automation and plugin orchestration platform with 400+ integrations connecting Slack, Notion, Jira, Google Workspace, and self-hosted tools.
 
-- **[Mattermost](https://github.com/mattermost/mattermost)**  
+- **[Excalidraw](https://github.com/excalidraw/excalidraw)** [![GitHub stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
+  Virtual collaborative whiteboard for real-time diagramming and team brainstorming, widely embedded as a plugin inside Notion, Obsidian, Nextcloud, and Mattermost.
 
-  Self-hosted Slack alternative with channels, file sharing, and extensive bot/webhook support; the open-source version has feature limitations compared to commercial tiers, but remains a mature enterprise option .
+- **[Syncthing](https://github.com/syncthing/syncthing)** [![GitHub stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers)  
+  Continuous peer-to-peer file synchronization across team devices without central cloud lock-in or third-party storage servers.
 
+- **[AFFiNE](https://github.com/toeverything/AFFiNE)** [![GitHub stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white)](https://github.com/toeverything/AFFiNE/stargazers)  
+  All-in-one workspace combining documents, whiteboards, and databases; a polished Notion and Miro alternative with local-first architecture and Docker Compose deployment.
 
+- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+  Notion-style workspace with documents, kanban boards, and databases; built with Flutter and Rust for native performance, local-first storage, and self-hostable sync.
 
-- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)**  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+  Modern project management for software teams with issues, cycles, modules, and pages; positioned as an open-source Jira and Linear alternative with Docker and Kubernetes deployment.
 
-  Open-source team communication platform with channels, video calls, and marketplace apps; supports Matrix bridging and is widely used in regulated and sovereign deployments .
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+  Open-source asynchronous team discussion, internal forum, and knowledge-sharing platform featuring a rich plugin architecture and Slack/SSO integrations.
 
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
+  Open-source team communication platform with channels, voice/video calls, and marketplace apps; supports Matrix federation and is widely used in sovereign deployments.
 
+- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, real-time collaborative team wiki and knowledge base with Markdown support, Slack unfurling/search plugins, and SSO authentication.
 
-- **[Zulip](https://github.com/zulip/zulip)**  
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+  Self-hosted Slack alternative with channels, playbooks, file sharing, and extensive bot/webhook/plugin support for engineering and DevSecOps teams.
 
-  Threaded team chat with topic-based organization; notable for offering full functionality in its open-source edition with no commercial feature gating, unlike some competitors .
+- **[Nextcloud Server](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+  Self-hosted content collaboration hub with an App Store of 400+ workplace plugins covering files, calendar, mail, video calls, kanban boards, and office editing.
 
+- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers)  
+  Fully open-source video conferencing with screen sharing, recording, and dial-in; deployable with Docker and embeddable as a privacy-respecting Zoom alternative.
 
+- **[Huly](https://github.com/hcengineering/platform)** [![GitHub stars](https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white)](https://github.com/hcengineering/platform/stargazers)  
+  All-in-one open-source workplace platform unifying team chat, docs, issue tracking, and HR/CRM workflows as a self-hosted alternative to Linear, Jira, Slack, and Notion.
 
-- **[Element (Matrix)](https://github.com/vector-im/element-web)**  
+- **[Focalboard](https://github.com/mattermost-community/focalboard)** [![GitHub stars](https://img.shields.io/github/stars/mattermost-community/focalboard?style=social&color=white)](https://github.com/mattermost-community/focalboard/stargazers)  
+  Open-source, self-hosted project management and kanban workspace alternative to Trello, Notion, and Asana, originally built as a Mattermost plugin and standalone app.
 
-  Client for the Matrix decentralized messaging protocol; used by the European Commission for 40,000+ employees, with the goal of sovereign, end-to-end encrypted communication that complements rather than replaces Teams .
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
+  Threaded team chat with topic-based organization; offers full functionality in its open-source edition with extensive bot and webhook integrations.
 
+- **[Docmost](https://github.com/docmost/docmost)** [![GitHub stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
+  Open-source collaborative wiki and documentation software with real-time editing, spaces, diagrams, and permissions as an alternative to Confluence and Notion.
 
+- **[LiveKit](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+  Open-source WebRTC real-time audio and video stack powering modern self-hosted team huddles, conferencing tools, and AI meeting assistants.
 
-- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)**  
+- **[WeKan](https://github.com/wekan/wekan)** [![GitHub stars](https://img.shields.io/github/stars/wekan/wekan?style=social&color=white)](https://github.com/wekan/wekan/stargazers)  
+  Open-source collaborative kanban board with swimlanes, granular RBAC, and webhook integrations for self-hosted task management.
 
-  Fully open-source video conferencing with screen sharing, recording, and dial-in; deployable on your own infrastructure with Docker, and widely used as a privacy-respecting Zoom alternative .
+- **[Etherpad](https://github.com/ether/etherpad)** [![GitHub stars](https://img.shields.io/github/stars/ether/etherpad?style=social&color=white)](https://github.com/ether/etherpad/stargazers)  
+  Real-time collaborative document editor with a mature plugin ecosystem for inline comments, export formats, authentication, and embeddable team pads.
 
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+  Comprehensive project management with Gantt charts, dependencies, budgets, and agile boards; the Community edition is free and open source with unlimited users.
 
+- **[Element (Matrix)](https://github.com/element-hq/element-web)** [![GitHub stars](https://img.shields.io/github/stars/element-hq/element-web?style=social&color=white)](https://github.com/element-hq/element-web/stargazers)  
+  Web client for the Matrix decentralized messaging protocol; used by the European Commission for 40,000+ employees for sovereign, end-to-end encrypted communication.
 
-- **[BigBlueButton](https://github.com/bigbluebutton/bigbluebutton)**  
+- **[Leantime](https://github.com/Leantime/leantime)** [![GitHub stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers)  
+  Approachable, goals-focused project management for small teams with strategy boards, milestones, and time tracking.
 
-  Web conferencing system purpose-built for online learning, with breakout rooms, polling, and LMS integrations (Canvas, Moodle); strong for education use cases .
+- **[BigBlueButton](https://github.com/bigbluebutton/bigbluebutton)** [![GitHub stars](https://img.shields.io/github/stars/bigbluebutton/bigbluebutton?style=social&color=white)](https://github.com/bigbluebutton/bigbluebutton/stargazers)  
+  Web conferencing system purpose-built for virtual training and online learning, with breakout rooms, polling, and Canvas/Moodle LMS plugins.
 
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Open-source HR and payroll software covering onboarding, leave management, expense claims, and workforce workflows as a self-hosted Deel/Rippling alternative.
 
+- **[CryptPad](https://github.com/cryptpad/cryptpad)** [![GitHub stars](https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white)](https://github.com/cryptpad/cryptpad/stargazers)  
+  Zero-knowledge, end-to-end encrypted collaborative office suite supporting rich text docs, spreadsheets, kanban boards, and whiteboards.
 
-- **[Nextcloud Office (Collabora Online)](https://github.com/nextcloud/richdocuments)**  
+- **[HedgeDoc](https://github.com/hedgedoc/hedgedoc)** [![GitHub stars](https://img.shields.io/github/stars/hedgedoc/hedgedoc?style=social&color=white)](https://github.com/hedgedoc/hedgedoc/stargazers)  
+  Open-source, real-time collaborative Markdown notes and presentation platform for engineering and documentation workflows.
 
-  Self-hosted document collaboration suite pairing Nextcloud's file infrastructure with Collabora Online (LibreOffice-based); provides real-time editing of docs, sheets, and slides with full data ownership .
+- **[ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer)** [![GitHub stars](https://img.shields.io/github/stars/ONLYOFFICE/DocumentServer?style=social&color=white)](https://github.com/ONLYOFFICE/DocumentServer/stargazers)  
+  Self-hosted office suite with strong DOCX/XLSX/PPTX compatibility; integrates with Nextcloud, ownCloud, and Mattermost via connector plugins.
 
+- **[HumHub](https://github.com/humhub/humhub)** [![GitHub stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
+  Modular open-source enterprise social intranet and team collaboration portal extendable with marketplace modules and plugins.
 
+- **[Redmine](https://github.com/redmine/redmine)** [![GitHub stars](https://img.shields.io/github/stars/redmine/redmine?style=social&color=white)](https://github.com/redmine/redmine/stargazers)  
+  Mature issue tracking and project wiki platform with highly configurable workflows, Gantt charts, and hundreds of third-party plugins.
 
-- **[ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer)**  
+- **[WorkAdventure](https://github.com/workadventure/workadventure)** [![GitHub stars](https://img.shields.io/github/stars/workadventure/workadventure?style=social&color=white)](https://github.com/workadventure/workadventure/stargazers)  
+  Open-source virtual office and spatial collaboration environment integrating proximity video huddles, Jitsi rooms, and collaborative whiteboards.
 
-  Self-hosted office suite with strong Microsoft Office format compatibility (DOCX, XLSX, PPTX); integrates with Nextcloud via a connector for a Google Docs-like experience with better fidelity for legacy Office files .
+- **[Element Synapse](https://github.com/element-hq/synapse)** [![GitHub stars](https://img.shields.io/github/stars/element-hq/synapse?style=social&color=white)](https://github.com/element-hq/synapse/stargazers)  
+  Reference Matrix homeserver enabling federated, self-hosted encrypted team chat and bidirectional Slack/Teams/IRC bridge plugins.
 
+- **[Collabora Online](https://github.com/CollaboraOnline/online)** [![GitHub stars](https://img.shields.io/github/stars/CollaboraOnline/online?style=social&color=white)](https://github.com/CollaboraOnline/online/stargazers)  
+  LibreOffice-powered collaborative online office suite providing WOPI-based real-time editing of documents, spreadsheets, and slides.
 
+- **[Chatto](https://github.com/chattocorp/chatto)** [![GitHub stars](https://img.shields.io/github/stars/chattocorp/chatto?style=social&color=white)](https://github.com/chattocorp/chatto/stargazers)  
+  Lightweight AGPL-3.0 self-hosted team and group chat application with real-time messaging and LiveKit-powered voice/video calls.
 
-- **[OpenProject](https://github.com/opf/openproject)**  
+- **[Nextcloud Talk](https://github.com/nextcloud/spreed)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/spreed?style=social&color=white)](https://github.com/nextcloud/spreed/stargazers)  
+  Native chat, screen sharing, and audio/video conferencing plugin for Nextcloud Server with full on-premises data control.
 
-  Comprehensive project management with Gantt charts, dependencies, budgets, and agile boards; the Community edition is free and open source with unlimited users, positioned as a Jira/Asana alternative .
+- **[ownCloud Infinite Scale](https://github.com/owncloud/ocis)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
+  High-performance Go-based self-hosted file sharing and workplace collaboration backend with WOPI collaborative editing support.
 
+- **[Horilla](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+  Free, open-source HRMS and payroll software covering recruitment, attendance, leave management, and employee lifecycle tracking.
 
+- **[Nextcloud Deck](https://github.com/nextcloud/deck)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/deck?style=social&color=white)](https://github.com/nextcloud/deck/stargazers)  
+  Trello-style kanban project and personal task management plugin built directly for Nextcloud teams.
 
-- **[Plane](https://github.com/makeplane/plane)**  
+- **[Taiga](https://github.com/taigaio/taiga-back)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers)  
+  Agile project management platform for Scrum and Kanban teams featuring backlog grooming, sprint planning, and burndown charts.
 
-  Modern project management for software teams with issues, cycles, and modules; explicitly positioned as an open-source Jira/Linear alternative, with Docker and Kubernetes deployment options .
-
-
-
-- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)**  
-
-  Notion-style workspace with documents, kanban boards, and databases; built with Flutter and Rust for native performance, local-first data storage, and self-hostable backend options .
-
-
-
-- **[AFFiNE](https://github.com/toeverything/AFFiNE)**  
-
-  All-in-one workspace combining documents, whiteboards, and databases; a polished Notion alternative with local-first architecture and Docker Compose deployment .
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Taiga** — Agile project management for Scrum and Kanban teams, with backlog grooming, sprint planning, and burndown charts .
-
-- **Leantime** — Approachable project management for small teams with strategy, milestones, and time tracking .
-
-- **Redmine** — Mature issue tracking with highly configurable workflows, Gantt charts, and wiki; older interface but extremely flexible .
-
-- **Chatto** — Newly open-sourced (AGPL-3.0) self-hosted team chat focused on lightweight resource usage, with end-to-end encrypted voice/video calls .
-
-- **Open-HR** — Early-stage open-source HR/payroll platform positioned as a Deel/Rippling equivalent; roadmap includes global payroll and compliance, though it is not yet production-ready .
+- **[Nextcloud Office (Richdocuments)](https://github.com/nextcloud/richdocuments)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/richdocuments?style=social&color=white)](https://github.com/nextcloud/richdocuments/stargazers)  
+  Official Nextcloud integration plugin connecting Collabora Online for real-time collaborative docs, sheets, and slides inside Nextcloud.
 
 
 
