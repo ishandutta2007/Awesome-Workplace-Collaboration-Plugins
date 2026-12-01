@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Workplace Collaboration Plugins Banner" width="100%" />
+</p>
+
 # Awesome Workplace Collaboration Plugins [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > **A curated directory of top SaaS workplace collaboration platforms, pricing & free-tier benchmarks, and self-hosted open-source alternatives for team chat, video conferencing, project management, document collaboration, and workflow plugins.**

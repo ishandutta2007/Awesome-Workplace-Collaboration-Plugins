@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Workplace Collaboration Plugins Banner">
+  <defs>
+    <!-- Deep modern tech gradient background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021" />
+      <stop offset="50%" stop-color="#151b38" />
+      <stop offset="100%" stop-color="#1e1642" />
+    </linearGradient>
+
+    <!-- Accent gradients -->
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="accentViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+
+    <!-- Subtle foreground card backdrop so title & subtitle never lose contrast -->
+    <linearGradient id="centerScrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1326" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#131936" stop-opacity="0.95" />
+    </linearGradient>
+
+    <!-- Glow filter for animated data pulses -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+
+    <!-- Motion paths for plugin integration flows (kept in outer bands) -->
+    <path id="flowLeft" d="M 40,95 C 140,40 210,170 290,115" />
+    <path id="flowRight" d="M 910,115 C 990,170 1060,40 1160,95" />
+    <path id="flowBottomLeft" d="M 55,255 C 140,210 205,275 295,235" />
+    <path id="flowBottomRight" d="M 905,235 C 995,275 1060,210 1145,255" />
+  </defs>
+
+  <!-- Layer 1: Background & Grid -->
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" />
+
+  <!-- Ambient glowing orbs (behind everything) -->
+  <circle cx="150" cy="70" r="140" fill="#38bdf8" opacity="0.10">
+    <animate attributeName="r" values="130;155;130" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1050" cy="250" r="150" fill="#a855f7" opacity="0.12">
+    <animate attributeName="r" values="145;170;145" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Layer 2: Dynamic Plugin Network Flows & Nodes (Left & Right Margins) -->
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <use href="#flowLeft" stroke="#38bdf8" stroke-opacity="0.35" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="2.4s" repeatCount="indefinite" />
+    </use>
+    <use href="#flowRight" stroke="#a855f7" stroke-opacity="0.35" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="0;24" dur="2.4s" repeatCount="indefinite" />
+    </use>
+    <use href="#flowBottomLeft" stroke="#818cf8" stroke-opacity="0.3" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="3s" repeatCount="indefinite" />
+    </use>
+    <use href="#flowBottomRight" stroke="#ec4899" stroke-opacity="0.3" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" values="0;20" dur="3s" repeatCount="indefinite" />
+    </use>
+  </g>
+
+  <!-- Animated Data Packets along flows -->
+  <circle r="4.5" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="3.2s" repeatCount="indefinite">
+      <mpath href="#flowLeft" />
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#c084fc" filter="url(#glow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite">
+      <mpath href="#flowRight" />
+    </animateMotion>
+  </circle>
+  <circle r="4" fill="#818cf8" filter="url(#glow)">
+    <animateMotion dur="4s" repeatCount="indefinite">
+      <mpath href="#flowBottomLeft" />
+    </animateMotion>
+  </circle>
+  <circle r="4" fill="#f472b6" filter="url(#glow)">
+    <animateMotion dur="3.8s" repeatCount="indefinite">
+      <mpath href="#flowBottomRight" />
+    </animateMotion>
+  </circle>
+
+  <!-- Left Floating Category Pills (gently bobbing in left margin, clear of center) -->
+  <g transform="translate(42, 62)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="152" height="36" rx="18" fill="#1e293b" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.45" />
+      <circle cx="20" cy="18" r="5" fill="#38bdf8" />
+      <text x="34" y="23" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Team Chat</text>
+    </g>
+  </g>
+
+  <g transform="translate(56, 218)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="5.2s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="170" height="36" rx="18" fill="#1e293b" fill-opacity="0.85" stroke="#818cf8" stroke-opacity="0.45" />
+      <circle cx="20" cy="18" r="5" fill="#818cf8" />
+      <text x="34" y="23" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Docs &amp; Wikis</text>
+    </g>
+  </g>
+
+  <!-- Right Floating Category Pills (gently bobbing in right margin, clear of center) -->
+  <g transform="translate(996, 62)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="4.8s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="162" height="36" rx="18" fill="#1e293b" fill-opacity="0.85" stroke="#a855f7" stroke-opacity="0.45" />
+      <circle cx="20" cy="18" r="5" fill="#a855f7" />
+      <text x="34" y="23" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Video &amp; Calls</text>
+    </g>
+  </g>
+
+  <g transform="translate(968, 218)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5.5s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="182" height="36" rx="18" fill="#1e293b" fill-opacity="0.85" stroke="#ec4899" stroke-opacity="0.45" />
+      <circle cx="20" cy="18" r="5" fill="#ec4899" />
+      <text x="34" y="23" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Project Tracking</text>
+    </g>
+  </g>
+
+  <!-- Layer 3 (Foreground): Protected Center Card with Title & Subtitle Always On Top -->
+  <g>
+    <!-- Foreground card container -->
+    <rect x="245" y="52" width="710" height="216" rx="16" fill="url(#centerScrim)" stroke="url(#accentCyan)" stroke-width="1.5" stroke-opacity="0.65" />
+
+    <!-- Top accent bar -->
+    <rect x="480" y="72" width="240" height="4" rx="2" fill="url(#accentCyan)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Main Title -->
+    <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.5" fill="#ffffff">
+      Awesome Workplace Collaboration Plugins
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="172" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1">
+      SaaS Pricing Benchmarks &amp; Open-Source Self-Hosted Collaboration Ecosystem
+    </text>
+
+    <!-- Static foreground highlight chips inside card (never obscured) -->
+    <g transform="translate(310, 198)">
+      <rect x="0" y="0" width="132" height="30" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text x="66" y="20" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600" fill="#7dd3fc">10 SaaS Leaders</text>
+
+      <rect x="148" y="0" width="144" height="30" rx="8" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.5" />
+      <text x="220" y="20" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600" fill="#d8b4fe">39+ OSS Projects</text>
+
+      <rect x="308" y="0" width="132" height="30" rx="8" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5" />
+      <text x="374" y="20" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600" fill="#6ee7b7">Live Star Badges</text>
+
+      <rect x="456" y="0" width="124" height="30" rx="8" fill="#1e293b" stroke="#f472b6" stroke-opacity="0.5" />
+      <text x="518" y="20" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" font-weight="600" fill="#f9a8d4">Plugin Stacks</text>
+    </g>
+  </g>
+</svg>
