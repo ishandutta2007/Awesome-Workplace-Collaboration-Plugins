@@ -36,6 +36,7 @@ This repository catalogs the leading **workplace collaboration tools**, **integr
 - [🏗️ Self-Hosted Stack Blueprints](#self-hosted-stack-blueprints)
 - [❓ Frequently Asked Questions](#frequently-asked-questions)
 - [🤝 How to Contribute](#how-to-contribute)
+- [⭐ Star History](#star-history)
 - [⚠️ Disclaimer](#disclaimer)
 
 <a name="sector-overview--market-dynamics"></a>
@@ -220,6 +221,12 @@ If you want to replace commercial per-seat SaaS subscriptions with a sovereign, 
 4. 🚀 Open a pull request with a brief summary of your changes.
 
 ⭐ Star the repository if you find this workplace collaboration directory useful!
+
+<a name="star-history"></a>
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workplace-Collaboration-Plugins&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workplace-Collaboration-Plugins&type=date&legend=top-left)
 
 <a name="disclaimer"></a>
 
