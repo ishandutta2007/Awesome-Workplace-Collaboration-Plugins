@@ -69,7 +69,7 @@ The global team and workplace collaboration software market is estimated at **$3
 
 ## 🔓 Open-Source GitHub Projects
 
-⭐ All open-source repositories below are sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.
+⭐ All open-source repositories below are sorted by GitHub_Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation and plugin orchestration platform with 400+ integrations connecting Slack, Notion, Jira, Google Workspace, and self-hosted tools.
@@ -251,7 +251,7 @@ If this curated directory helped you compare SaaS tools or build your self-hoste
 ## ⚠️ Disclaimer
 
 - 📌 This is a **community-curated** list — not exhaustive and not a commercial endorsement.
-- 🔄 SaaS pricing, free-tier quotas, valuations, and GitHub Stars_Counts change over time; verify current terms directly with each vendor or repository before procurement.
+- 🔄 SaaS pricing, free-tier quotas, valuations, and GitHub_Stars_Counts change over time; verify current terms directly with each vendor or repository before procurement.
 - 🧪 Open-source collaboration and HR/payroll tools vary in production maturity; review licensing (such as AGPL-3.0, MIT, Apache-2.0, or fair-code terms) and security requirements prior to deployment.
 - 🖥️ Self-hosted deployments require infrastructure management, backups, and security hardening; open-source software still incurs operational costs in compute and maintenance.
 - 🔐 Deel's Slack and Google Workspace access-management integrations require eligible subscription plans and directory/SSO setup; verify plan compatibility before planning workflows around them.
